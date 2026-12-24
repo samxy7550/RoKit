@@ -1,0 +1,16 @@
+{
+  "name": "RoKit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "RoKit": {
+        "$path": "src"
+      }
+    },
+    "ServerScriptService": {
+      "RoKitTests": {
+        "$path": "tests/Run.server.lua"
+      }
+    }
+  }
+}
